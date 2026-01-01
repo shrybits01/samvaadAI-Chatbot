@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SamvaadAI - Chat Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;300;400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="chat-window">
+        <button class="close">✕ SamvaadAI</button>
+        <div class="chat">
+            <div class="model">
+                <p>Hello 👋 I'm SamvaadAI. Ask. Learn. Converse intelligently.</p>
+            </div>
+        </div>
+        <div class="input-area">
+            <input placeholder="Ask me anything..." type="text">
+            <button>
+                <img src="send-icon.png" alt="send" onerror="this.style.display='none'; this.parentElement.innerText='➤'">
+            </button>
+        </div>
+    </section>
+    <div class="chat-button">
+        <img src="chat-icon.png" alt="start chat" onerror="this.parentElement.innerText='💬'">
+    </div>
+    
+    <!-- NO IMPORT MAP! -->
+    <script src="main.js"></script>
+    
+</body>
+</html>
